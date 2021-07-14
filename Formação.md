@@ -13,3 +13,5 @@ OBR: Aprender o suficiente para realizar teste de API.
 2 - [Node.js API testável](https://www.youtube.com/watch?v=l4glc0XNVbM&t=39s) - Vai até a aula 16<br>
 3 - [Construindo uma suíte de testes para suas APIs ](https://www.youtube.com/watch?v=PyNZBDnt6WA) <br>
 
+**Outros**
+
