@@ -10,9 +10,11 @@ OBR: Aprender o suficiente para realizar teste de API.
 
 **Projetos**
 
+0 - [Criando uma API do Zero - NodeJS](https://www.youtube.com/watch?v=Q9oVStZ1DJA) - ... <br>
 1 - [Criando APIs com NodeJs](https://www.youtube.com/watch?v=wDWdqlYxfcw&list=PLHlHvK2lnJndvvycjBqQAbgEDqXxKLoqn) <br>
-2 - [Node.js API testável](https://www.youtube.com/watch?v=l4glc0XNVbM&t=39s) - Vai até a aula 16<br>
+2 - [Node.js API testável](https://www.youtube.com/watch?v=l4glc0XNVbM&t=39s) - <br>
 3 - [Construindo uma suíte de testes para suas APIs ](https://www.youtube.com/watch?v=PyNZBDnt6WA) <br>
+4 - [API com Node.JS - Passo 0 - Introdução (O que é uma REST API?)](https://www.youtube.com/watch?v=d_vXgK4uZJM&list=PLWgD0gfm500EMEDPyb3Orb28i7HK5_DkR) <br/>
 
 **Outros**
 
