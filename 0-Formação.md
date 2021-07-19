@@ -18,5 +18,7 @@ Associado a [MongoDB](https://github.com/Wanderson304/MongoDB/wiki/1.0-Forma%C3%
 3 - [Construindo uma suíte de testes para suas APIs ](https://www.youtube.com/watch?v=PyNZBDnt6WA) <br>
 4 - [API com Node.JS - Passo 0 - Introdução (O que é uma REST API?)](https://www.youtube.com/watch?v=d_vXgK4uZJM&list=PLWgD0gfm500EMEDPyb3Orb28i7HK5_DkR) <br/>
 
-**Outros**
+**Projetos Web**
+
+[Mini projetos javascript (Iniciantes) - 08 CRUD Completo](https://www.youtube.com/watch?v=_HEIqE_qqbQ) <br>
 
