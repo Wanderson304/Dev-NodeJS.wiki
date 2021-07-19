@@ -8,6 +8,8 @@ OBR: Aprender o suficiente para realizar teste de API.
 3 - [Curso Completo do Desenvolvedor NodeJS e MongoDB](https://www.udemy.com/course/curso-completo-do-desenvolvedor-nodejs/) <br> 
 4 - [Curso completo de APIs com Nodejs, Express + MongoDB, SQL](https://www.udemy.com/course/curso-nodejs/) <br>
 
+Associado a [MongoDB](https://github.com/Wanderson304/MongoDB/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+
 **Projetos**
 
 0 - [Criando uma API do Zero - NodeJS](https://www.youtube.com/watch?v=Q9oVStZ1DJA) - ... <br>
