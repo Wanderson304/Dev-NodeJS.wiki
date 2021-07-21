@@ -17,6 +17,7 @@ Associado a [MongoDB](https://github.com/Wanderson304/MongoDB/wiki/1.0-Forma%C3%
 2 - [Node.js API testável](https://www.youtube.com/watch?v=l4glc0XNVbM&t=39s) - <br>
 3 - [Construindo uma suíte de testes para suas APIs ](https://www.youtube.com/watch?v=PyNZBDnt6WA) <br>
 4 - [API com Node.JS - Passo 0 - Introdução (O que é uma REST API?)](https://www.youtube.com/watch?v=d_vXgK4uZJM&list=PLWgD0gfm500EMEDPyb3Orb28i7HK5_DkR) <br/>
+5 - [API Pix do ZERO a produção em Node JS! - Gerencianet](https://www.youtube.com/watch?v=bo1THXaohU0) <br>
 
 **Projetos Web**
 
