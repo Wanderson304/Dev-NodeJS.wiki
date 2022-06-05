@@ -9,7 +9,7 @@
 [Deploy de apps Node.js | Masterclass #03](https://www.youtube.com/watch?v=ICIz5dE3Xfg) <br>
 [Deploy de aplicações NodeJS à AWS com Docker | Diego Fernandes](https://www.youtube.com/watch?v=kqBCHYf_adA) <br>
 
-[Configurar URL](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-18-04-pt)
+[Configuração do sistema linux para suportar NODE.JS// Aplicar URL](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-18-04-pt)
 
 **Ferramentas de Deploy**
 
