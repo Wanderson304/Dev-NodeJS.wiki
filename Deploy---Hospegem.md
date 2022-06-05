@@ -1,7 +1,7 @@
 **Deploy**
 
 [**Como Configurar um aplicativo Node.js para produção no Ubuntu 18.04**](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-18-04-pt#pre-requisitos) <br>
-[Como instalar o Nginx no Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-18-04) <br>
+[**Como instalar o Nginx no Ubuntu**](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-18-04) <br>
 [**Configuração do sistema linux para suportar NODE.JS**// Aplicar URL](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-18-04-pt) <br>
 [**Colocando sua aplicação NodeJS para iniciar junto com o servidor**](https://www.youtube.com/watch?v=tgFViGwOJhQ&t=1000s) <br>
 
