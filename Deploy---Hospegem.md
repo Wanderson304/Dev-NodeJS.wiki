@@ -15,7 +15,7 @@
 [Deploy de aplicações NodeJS à AWS com Docker | Diego Fernandes](https://www.youtube.com/watch?v=kqBCHYf_adA) <br>
 
 [Instalando Node.js e NGINX no Ubuntu 18.04](https://www.linode.com/docs/guides/how-to-install-nodejs-and-nginx-on-ubuntu-18-04/) <br>
-[Deploying a Node.js app on a Linux/Unix production server](https://www.phusionpassenger.com/library/walkthroughs/deploy/nodejs/ownserver/nginx/oss/bionic/deploy_app.html) <br>
+[Deploying a Node.js app on a Linux/Unix production server](https://www.phusionpassenger.com/library/walkthroughs/deploy/nodejs/ownserver/nginx/oss/bionic/deploy_app.html) - **Prece Bom** <br>
 
 **Ferramentas de Deploy**
 
