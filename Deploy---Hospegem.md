@@ -2,6 +2,7 @@
 
 [Rodando aplicação Node.js em servidor Apache](https://www.youtube.com/watch?v=D06nEC6G8M0) <br>
 [Como Hospedar Sua Aplicação NodeJS](https://www.youtube.com/watch?v=CIpiXuX9U2U) <br>
+[Criando API com NodeJS e hospedando de graça no Heroku](https://www.youtube.com/watch?v=d45CJyRvXks) <br>
 [Como criar e publicar seu primeiro servidor com NodeJS | Getting Started #7](https://www.youtube.com/watch?v=163jmMqvGmY) <br>
 [O jeito mais fácil de subir uma aplicação NODE.JS para um servidor DE GRAÇA! | AWS EC2.](https://www.youtube.com/watch?v=u-o7cqzK6u8)<br>
 [Como subir uma aplicação Node.js no Linux, do zero e usando PM2?](https://www.youtube.com/watch?v=M_NIHh2ybfs) <br>
