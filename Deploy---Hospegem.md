@@ -1,6 +1,7 @@
 **Deploy**
 
-[**Configuração do sistema linux para suportar NODE.JS**// Aplicar URL](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-18-04-pt)
+[**Configuração do sistema linux para suportar NODE.JS**// Aplicar URL](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-18-04-pt) <br>
+[**Colocando sua aplicação NodeJS para iniciar junto com o servidor**](https://www.youtube.com/watch?v=tgFViGwOJhQ&t=1000s) <br>
 
 [Rodando aplicação Node.js em servidor Apache](https://www.youtube.com/watch?v=D06nEC6G8M0) <br>
 [Como Hospedar Sua Aplicação NodeJS](https://www.youtube.com/watch?v=CIpiXuX9U2U) <br>
