@@ -2,3 +2,4 @@
 
 [Rodando aplicação Node.js em servidor Apache](https://www.youtube.com/watch?v=D06nEC6G8M0) <br>
 [Como Hospedar Sua Aplicação NodeJS](https://www.youtube.com/watch?v=CIpiXuX9U2U) <br>
+[Como criar e publicar seu primeiro servidor com NodeJS | Getting Started #7](https://www.youtube.com/watch?v=163jmMqvGmY) <br>
