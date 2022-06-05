@@ -18,6 +18,12 @@
 [Instalando Node.js e NGINX no Ubuntu 18.04](https://www.linode.com/docs/guides/how-to-install-nodejs-and-nginx-on-ubuntu-18-04/) <br>
 [Deploying a Node.js app on a Linux/Unix production server](https://www.phusionpassenger.com/library/walkthroughs/deploy/nodejs/ownserver/nginx/oss/bionic/deploy_app.html) - **Prece Bom** <br>
 
+**_Certificado SSL_**
+
+[Como configurar o NGINX para usar certificados SSL/TLS no Ubuntu](https://medium.com/vacatronics/como-configurar-o-nginx-para-usar-certificados-ssl-tls-no-ubuntu-5dc993e08085) <br>
+[Como proteger o Nginx com o Let's Encrypt no Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-20-04-pt) <br>
+[Como instalar um certificado SSL no Nginx para Ubuntu](https://brhost.io/sys/knowledgebase/20/Como-instalar-um-certificado-SSL-no-Nginx-para-Ubuntu.html) <br>
+
 **Ferramentas de Deploy**
 
 **_PM2_ - Gerenciador de processos**
@@ -30,3 +36,4 @@
 [Hands-on: NodeJS - PM2](https://www.youtube.com/watch?v=rFv_PRU2nrU) <br>
 []() <br>
 []() <br>
+
