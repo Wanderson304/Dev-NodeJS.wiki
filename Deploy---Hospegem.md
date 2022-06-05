@@ -6,6 +6,7 @@
 [O jeito mais fácil de subir uma aplicação NODE.JS para um servidor DE GRAÇA! | AWS EC2.](https://www.youtube.com/watch?v=u-o7cqzK6u8)<br>
 [Como subir uma aplicação Node.js no Linux, do zero e usando PM2?](https://www.youtube.com/watch?v=M_NIHh2ybfs) <br>
 [Deploy de apps Node.js | Masterclass #03](https://www.youtube.com/watch?v=ICIz5dE3Xfg) <br>
+[Deploy de aplicações NodeJS à AWS com Docker | Diego Fernandes](https://www.youtube.com/watch?v=kqBCHYf_adA) <br>
 
 **Ferramentas de Deploy**
 
