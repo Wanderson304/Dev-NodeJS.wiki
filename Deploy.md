@@ -4,3 +4,15 @@
 [Como Hospedar Sua Aplicação NodeJS](https://www.youtube.com/watch?v=CIpiXuX9U2U) <br>
 [Como criar e publicar seu primeiro servidor com NodeJS | Getting Started #7](https://www.youtube.com/watch?v=163jmMqvGmY) <br>
 [O jeito mais fácil de subir uma aplicação NODE.JS para um servidor DE GRAÇA! | AWS EC2.](https://www.youtube.com/watch?v=u-o7cqzK6u8)<br>
+
+**Ferramentas de Deploy**
+
+**_PM2_ - Gerenciador de processos**
+
+[Doc PM2](https://pm2.keymetrics.io/docs/usage/pm2-doc-single-page/) <br>
+
+[WPPConnect - PM2: Subindo um servidor no PM2](https://www.youtube.com/watch?v=kuSU6xON0Ac) <br>
+[PM2 - Gerente de Processo para Node.js - Gerenciamento, monitoramento, logs, e muito mais...Confira!](https://www.youtube.com/watch?v=eKJJbcQOMC4) <br>
+[Hands-on: NodeJS - PM2](https://www.youtube.com/watch?v=rFv_PRU2nrU) <br>
+[]() <br>
+[]() <br>
