@@ -1,5 +1,7 @@
 **Deploy**
 
+[**Configuração do sistema linux para suportar NODE.JS**// Aplicar URL](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-18-04-pt)
+
 [Rodando aplicação Node.js em servidor Apache](https://www.youtube.com/watch?v=D06nEC6G8M0) <br>
 [Como Hospedar Sua Aplicação NodeJS](https://www.youtube.com/watch?v=CIpiXuX9U2U) <br>
 [Criando API com NodeJS e hospedando de graça no Heroku](https://www.youtube.com/watch?v=d45CJyRvXks) <br>
@@ -8,8 +10,6 @@
 [Como subir uma aplicação Node.js no Linux, do zero e usando PM2?](https://www.youtube.com/watch?v=M_NIHh2ybfs) <br>
 [Deploy de apps Node.js | Masterclass #03](https://www.youtube.com/watch?v=ICIz5dE3Xfg) <br>
 [Deploy de aplicações NodeJS à AWS com Docker | Diego Fernandes](https://www.youtube.com/watch?v=kqBCHYf_adA) <br>
-
-[Configuração do sistema linux para suportar NODE.JS// Aplicar URL](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-18-04-pt)
 
 **Ferramentas de Deploy**
 
