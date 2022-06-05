@@ -4,7 +4,8 @@
 OBR: Aprender o suficiente para realizar teste de API.
 
 1 - [Curso de Javascript CBF](https://www.youtube.com/watch?v=lcKo-ycLDNw&list=PLx4x_zx8csUj3IbPQ4_X5jis_SkCol3eC) - Aula 23 - ...<br>
-2 - [Curso JavaScript Ninja](https://www.udemy.com/course/curso-javascript-ninja/)<br>
+2.1 - [Curso JavaScript Ninja](https://www.udemy.com/course/curso-javascript-ninja/)<br>
+2.2 - [Curso de Node.JS](https://www.youtube.com/watch?v=LLqq6FemMNQ&list=PLJ_KhUnlXUPtbtLwaxxUxHqvcNQndmI4B) <br>
 3 - [Curso Completo do Desenvolvedor NodeJS e MongoDB](https://www.udemy.com/course/curso-completo-do-desenvolvedor-nodejs/) <br> 
 4 - [Curso completo de APIs com Nodejs, Express + MongoDB, SQL](https://www.udemy.com/course/curso-nodejs/) <br>
 
