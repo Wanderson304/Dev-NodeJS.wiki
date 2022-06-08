@@ -27,4 +27,4 @@ Associado a [MongoDB](https://github.com/Wanderson304/MongoDB/wiki/1.0-Forma%C3%
 [Mini projetos javascript (iniciantes) - 05 COUNTDOWN](https://www.youtube.com/watch?v=nmWrwFjiCvo&list=PLDgemkIT111AzoS1rB61sgMJbsEA4pyD2&index=7) <br>
 [Mini projetos javascript (Iniciantes) - 07 todo-list](https://www.youtube.com/watch?v=oGEYs52ZuHY&list=PLDgemkIT111AzoS1rB61sgMJbsEA4pyD2&index=9) <br>
 [Mini projetos javascript (Iniciantes) - 08 CRUD Completo](https://www.youtube.com/watch?v=_HEIqE_qqbQ) <br>
-
+[To do list com NodeJS](https://www.youtube.com/watch?v=Ux_AM1kWvSc&list=PLR8JXremim5BhTIEpqbHcVkdeYE6lUaNh) <br>
