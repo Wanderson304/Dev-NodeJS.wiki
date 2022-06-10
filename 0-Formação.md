@@ -21,6 +21,7 @@ Associado a [MongoDB](https://github.com/Wanderson304/MongoDB/wiki/1.0-Forma%C3%
 4 - [API com Node.JS - Passo 0 - Introdução (O que é uma REST API?)](https://www.youtube.com/watch?v=d_vXgK4uZJM&list=PLWgD0gfm500EMEDPyb3Orb28i7HK5_DkR) <br/>
 5 - [API Pix do ZERO a produção em Node JS! - Gerencianet](https://www.youtube.com/watch?v=bo1THXaohU0) <br>
 6 - [Criando um ambiente de API com NodeJs + MongoDB utilizando Docker e Docker compose](https://www.youtube.com/watch?v=z4Vmpc1BOx0) <br>
+7 - [**API com Node.JS Pratico**](https://www.youtube.com/watch?v=d_vXgK4uZJM&list=PLWgD0gfm500EMEDPyb3Orb28i7HK5_DkR) <br> 
 
 **Projetos Web**
 
