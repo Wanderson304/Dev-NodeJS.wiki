@@ -27,6 +27,7 @@ Associado a [MongoDB](https://github.com/Wanderson304/MongoDB/wiki/1.0-Forma%C3%
 8 - [Criando API com NodeJS e MySQL](https://www.youtube.com/watch?v=OPMUwZd3eA4) <br>
 9 - [**Como Fazer Uma API // o jeito mais fácil e moderno que eu já vi**](https://www.youtube.com/watch?v=f7JWDLFhR_c) <br>
 10 - [Crie uma API RESTful com Node.js e MongoDB | CRUD com Node, Express e Mongoose](https://www.youtube.com/watch?v=K5QaTfE5ylk) <br>
+11 - [Nodejs Mongodb CRUD (Desarrollo y Despliegue), Aplicación web desde Cero](https://www.youtube.com/watch?v=I-MhmB5B6Zk) <br>
 
 **Projetos Web**
 
