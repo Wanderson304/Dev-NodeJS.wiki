@@ -4,8 +4,8 @@
 OBR: Aprender o suficiente para realizar teste de API.
 
 0.0 - [Curso de JavaScript 00](https://www.youtube.com/watch?v=c_ZCzdMUlxk&list=PLm-VCNNTu3LnlPhqxx03kvjQd3qF6EBdz&index=2) - OK <br>
-0.0 - [Curso de Node.js Para Completos Iniciantes](https://www.youtube.com/watch?v=IOfDoyP1Aq0) - 01:32:00 <br>
-1.0 - [Curso de Javascript CBF](https://www.youtube.com/watch?v=lcKo-ycLDNw&list=PLx4x_zx8csUj3IbPQ4_X5jis_SkCol3eC) - Aula 23 - ... [[Curso de base]]<br>
+0.0 - [Curso de Node.js Para Completos Iniciantes](https://www.youtube.com/watch?v=IOfDoyP1Aq0) - OK [[Curso de base]]<br> <br>
+1.0 - [Curso de Javascript CBF](https://www.youtube.com/watch?v=lcKo-ycLDNw&list=PLx4x_zx8csUj3IbPQ4_X5jis_SkCol3eC) - Aula 23 - ... 
 1.2 - [Mini curso de Node.js](https://www.youtube.com/playlist?list=PLmY5AEiqDWwBHJ3i_8MDSszXXRTcFdkSu) <br>
 1.1 - [API com Node JS ](https://www.youtube.com/watch?v=_imMNCUQ6uA&list=PLZO_SqCI6cXa2kqP-q7je-BEmhcA3ybVo) <br>
 2.1 - [Curso JavaScript Ninja](https://www.udemy.com/course/curso-javascript-ninja/)<br>
