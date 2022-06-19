@@ -13,6 +13,7 @@ OBR: Aprender o suficiente para realizar teste de API.
 2.3 - [Curso MERN STACK](https://www.youtube.com/watch?v=xFMKYhlOtSE&list=PLf7vZ02bgXGWPYTDBP8Bd8C1rLqj0BRV3) <br>
 3 - [Curso Completo do Desenvolvedor NodeJS e MongoDB](https://www.udemy.com/course/curso-completo-do-desenvolvedor-nodejs/) <br> 
 4 - [Curso completo de APIs com Nodejs, Express + MongoDB, SQL](https://www.udemy.com/course/curso-nodejs/) <br>
+5 - [**Curso Fullstack Developer**](https://www.youtube.com/playlist?list=PLpJQbtSNM6gqOetD7Bi4LShZR8mZiskQ_) - [[Não é o foco mais é bom aprender]]
 
 Associado a [MongoDB](https://github.com/Wanderson304/MongoDB/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
