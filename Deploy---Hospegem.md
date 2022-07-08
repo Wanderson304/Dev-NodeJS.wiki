@@ -24,6 +24,11 @@
 [Como configurar o NGINX para usar certificados SSL/TLS no Ubuntu](https://medium.com/vacatronics/como-configurar-o-nginx-para-usar-certificados-ssl-tls-no-ubuntu-5dc993e08085) <br>
 [Como instalar um certificado SSL no Nginx para Ubuntu](https://brhost.io/sys/knowledgebase/20/Como-instalar-um-certificado-SSL-no-Nginx-para-Ubuntu.html) <br>
 
+**Usando CentOS**
+
+[Como instalar o Node.js no CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-centos-8) <br>
+[Como instalar o Nginx no CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-centos-8-pt) <br>
+
 **Ferramentas de Deploy**
 
 **_PM2_ - Gerenciador de processos**
