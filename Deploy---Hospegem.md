@@ -27,7 +27,9 @@
 **Usando CentOS**
 
 [Como instalar o Node.js no CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-centos-8) <br>
-[Como instalar o Nginx no CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-centos-8-pt) <br>
+[How To Install NodeJS On CentOS 8 / RHEL 8](https://www.itzgeek.com/how-tos/linux/centos-how-tos/how-to-install-node-js-on-rhel-8.html) <br>
+[Como instalar o Nginx no CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-centos-8-pt) - Use para proxy reverso<br>
+
 
 **Ferramentas de Deploy**
 
