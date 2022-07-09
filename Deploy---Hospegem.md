@@ -28,6 +28,7 @@
 
 [**Como instalar Node.js e NGINX no CentOS 8**](https://www.linode.com/docs/guides/how-to-install-nodejs-and-nginx-on-centos-8/) <br>
 [**Nginx : SSL/TLS Setting**](https://www.server-world.info/en/note?os=CentOS_8&p=nginx&f=3) <br>
+[Como proteger o Nginx com Let's Encrypt no CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-8) <br>
 [Como instalar o Node.js no CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-centos-8) <br>
 [How To Install NodeJS On CentOS 8 / RHEL 8](https://www.itzgeek.com/how-tos/linux/centos-how-tos/how-to-install-node-js-on-rhel-8.html) <br>
 [**How to Configure Nginx as Reverse Proxy for Nodejs App**](https://www.tecmint.com/nginx-as-reverse-proxy-for-nodejs-app/) <br>
