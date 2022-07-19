@@ -2,6 +2,8 @@
 
 [Background Jobs com NestJS - Code/drops #75](https://www.youtube.com/watch?v=cpLBaVBMg2Y) <br>
 [Como escalar jobs de uma fila de mensageria em aplicações Nest.js?](https://www.youtube.com/watch?v=YqOKMa-vTwQ)  <br>
+[Como agendar tarefas em Node.js?](https://www.youtube.com/watch?v=ZPfC7bFcUFg) <br>
+
 [Sistema de filas com pioridades usando Node.js e Redis | Manipulando jobs em background com Bull](https://www.youtube.com/watch?v=GOISMrNzYwQ&t=20s)  <br>
 [Background jobs (filas) no Node.js com Redis | Masterclass ](https://www.youtube.com/watch?v=uonKHztGhko)  <br>
 [Intensivão Nest.js: do Básico ao Avançado](https://www.youtube.com/watch?v=PHIMN85trgk)  <br>
