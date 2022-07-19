@@ -24,6 +24,8 @@
 [Como configurar o NGINX para usar certificados SSL/TLS no Ubuntu](https://medium.com/vacatronics/como-configurar-o-nginx-para-usar-certificados-ssl-tls-no-ubuntu-5dc993e08085) <br>
 [Como instalar um certificado SSL no Nginx para Ubuntu](https://brhost.io/sys/knowledgebase/20/Como-instalar-um-certificado-SSL-no-Nginx-para-Ubuntu.html) <br>
 [Como Instalar um Certificado SSL Grátis com Nginx e Let’s Encrypt](https://coffops.com/como-instalar-um-certificado-ssl-gratis-com-nginx-e-lets-encrypt/) <br>
+[Remove letsencrypt certificate ubuntu](https://www.codegrepper.com/code-examples/shell/remove+letsencrypt+certificate+ubuntu) <br>
+
 
 **Usando CentOS**
 
