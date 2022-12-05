@@ -1,5 +1,7 @@
 **Architecture**
 
+Associado a [Clean-Architecture](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/Clean-Architecture) <br>
+
 _**CLEAN ARCHITECTURE**_
 
 [Entenda CLEAN ARCHITECTURE de uma vez por todas! ](https://www.youtube.com/watch?v=HynTfTli4mw) <br>
@@ -14,7 +16,10 @@ _**CLEAN ARCHITECTURE**_
 [SOLID e Design de Software na prática](https://www.youtube.com/watch?v=4oVByCJJkRI) <br>
 [API em NodeJS com Clean Architecture e TDD - Project Setup](https://www.youtube.com/watch?v=vV1wQ6GFH0A&list=PL9aKtVrF05DyEwK5kdvzrYXFdpZfj1dsG) <br>
 
-Associado a [Clean-Architecture](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/Clean-Architecture) <br>
+_**MVC ARCHITECTURE**_
+
+[Criamos um servidor de API Node.js com estrutura de pastas MVC e banco de dados SQL Server](https://www.youtube.com/watch?v=b1uOll18Jg0) <br>
+[Nodejs-Express-Mysql (MVC) crud app](https://www.youtube.com/watch?v=epx7VfdjaMc&list=PLwu_zulI7CDNdk0dPzRiUUoBWhqzBSAso) <br>
 
 **Outros**
 
