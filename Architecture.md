@@ -1,9 +1,20 @@
 **Architecture**
 
-[Clean Architecture](https://www.youtube.com/watch?v=BuSf7VsH064) <br>
-[Clean Architecture II](https://www.youtube.com/watch?v=YaGVURjB33I) <br>
+_**CLEAN ARCHITECTURE**_
+
+[Entenda CLEAN ARCHITECTURE de uma vez por todas! ](https://www.youtube.com/watch?v=HynTfTli4mw) <br>
+[Clean Architecture I](https://www.youtube.com/watch?v=uvPudMDlOh8&list=PLBD8to5dJhvyr07t03AjYYQ_8LNHrQKF4) <br>
+[Clean Architecture II](https://www.youtube.com/watch?v=BuSf7VsH064) <br>
+[Clean Architecture III](https://www.youtube.com/watch?v=YaGVURjB33I) <br>
+[Clean Architecture IV](https://www.youtube.com/watch?v=BuSf7VsH064&t=1940s) <br> 
+
+[Clean Architecture com TypeScript & Node.js - Paulo Henrique](https://www.youtube.com/watch?v=KsMd9GrdB64) <br>
+[REST, GraphQL, Clean Architecture e TypeScript com Rodrigo Manguinho](https://www.youtube.com/watch?v=P0gpCCA8ZPs) <br>
 [NodeJs, TDD e Clean Architecture](https://www.youtube.com/playlist?list=PL9aKtVrF05DyEwK5kdvzrYXFdpZfj1dsG) <br>
 [SOLID e Design de Software na prática](https://www.youtube.com/watch?v=4oVByCJJkRI) <br>
+[API em NodeJS com Clean Architecture e TDD - Project Setup](https://www.youtube.com/watch?v=vV1wQ6GFH0A&list=PL9aKtVrF05DyEwK5kdvzrYXFdpZfj1dsG) <br>
 
+Associado a [Clean-Architecture](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/Clean-Architecture) <br>
 
 **Outros**
+
