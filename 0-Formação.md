@@ -44,3 +44,7 @@ Associado a [MongoDB](https://github.com/Wanderson304/MongoDB/wiki/1.0-Forma%C3%
 [Mini projetos javascript (Iniciantes) - 08 CRUD Completo](https://www.youtube.com/watch?v=_HEIqE_qqbQ) <br>
 [To do list com NodeJS](https://www.youtube.com/watch?v=Ux_AM1kWvSc&list=PLR8JXremim5BhTIEpqbHcVkdeYE6lUaNh) <br>
 [Coleção mine Projetos](https://www.youtube.com/watch?v=FNg7UGbAEmg&list=PLuAymnubZ_0rAZFDAQg9KAB2I-pj9nPmO) <br>
+
+**Outros**
+
+[NodeJs, Typescript, TDD, DDD, Clean Architecture e SOLID](https://www.udemy.com/course/tdd-com-mango/) <br>
