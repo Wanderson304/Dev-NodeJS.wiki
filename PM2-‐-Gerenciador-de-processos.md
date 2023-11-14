@@ -9,3 +9,8 @@
 04 - [Diferenças entre Docker, PM2 e NPM](https://www.youtube.com/watch?v=z79IIsvat0I) <br>
 04 - [NodeJS - Monitorando e gerenciando aplicações com PM2](https://www.youtube.com/watch?v=t3evzQysksA) <br>
 
+**Erros do dia adia** <br>
+
+[pm2.ps1 não pode ser carregado porque a execução de scripts foi desabilitada neste sistema. Para obter mais informações, consulte 
+about_Execution_Policies em https://go.microsoft.com/fwlink/?LinkID=135170.](https://pt.stackoverflow.com/questions/220078/o-que-significa-o-erro-execu%C3%A7%C3%A3o-de-scripts-foi-desabilitada-neste-sistema) <br>
+
