@@ -9,6 +9,10 @@
 04 - [Diferenças entre Docker, PM2 e NPM](https://www.youtube.com/watch?v=z79IIsvat0I) <br>
 04 - [NodeJS - Monitorando e gerenciando aplicações com PM2](https://www.youtube.com/watch?v=t3evzQysksA) <br>
 
+**Outros**
+
+[Auto restart apps on file change](https://pm2.keymetrics.io/docs/usage/watch-and-restart/) - Aplica a alteraçao em tempo real.<br>
+
 **Erros do dia adia** <br>
 
 [pm2.ps1 não pode ser carregado porque a execução de scripts foi desabilitada neste sistema. Para obter mais informações, consulte 
