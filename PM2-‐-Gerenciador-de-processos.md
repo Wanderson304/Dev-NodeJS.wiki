@@ -7,4 +7,5 @@
 02 - [PM2 - Gerente de Processo para Node.js - Gerenciamento, monitoramento, logs, e muito mais...Confira!](https://www.youtube.com/watch?v=eKJJbcQOMC4) <br>
 03 - [Hands-on: NodeJS - PM2](https://www.youtube.com/watch?v=rFv_PRU2nrU) <br>
 04 - [Diferenças entre Docker, PM2 e NPM](https://www.youtube.com/watch?v=z79IIsvat0I) <br>
+04 - [NodeJS - Monitorando e gerenciando aplicações com PM2](https://www.youtube.com/watch?v=t3evzQysksA) <br>
 
