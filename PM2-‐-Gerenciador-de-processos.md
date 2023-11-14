@@ -1,4 +1,4 @@
-**NPM - Gerenciador de pacote**
+**PM2 ‐ Gerenciador de processos**
 
 [Doc PM2](https://pm2.keymetrics.io/docs/usage/pm2-doc-single-page/) <br>
 [Doc PM2 - Comandos](https://www.npmjs.com/package/pm2) <br>
