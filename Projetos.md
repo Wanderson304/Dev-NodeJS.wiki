@@ -1,5 +1,6 @@
 **Projetos**
 
+[[Live] Aulão de Backend Node.js + MySQ](https://www.youtube.com/watch?v=Ves-9eOWh7M) <br>
 [Crie e Faça Deploy de uma API COMPLETA com Node, TypeScript & MongoDB](https://www.youtube.com/watch?v=gU3kp7Aw0JI) <br>
 [Node.js: Crie sua primeira API RESTful com MongoDB](https://www.udemy.com/course/nodejs-crie-sua-primeira-api-restful-com-mongodb/) <br>
 [NodeJs How to upload Files + uploading to AWS S3 using Express, Multer](https://www.youtube.com/watch?v=jwp4U6v-3h4) <br>
@@ -7,5 +8,6 @@
 [Curso completo de APIs com Nodejs, Express + MongoDB, SQL](https://www.udemy.com/course/curso-nodejs/) <br>
 [Advanced MERN Tutorial - Inventory Management App](https://www.youtube.com/watch?v=wlxx3SCHZKk) <br>
 [Node.js E-Commerce App with REST API: Let's Build a Real-Life Example!](https://www.youtube.com/watch?v=S6Yd5cPtXr4&list=PL0g02APOH8okXhOQLOLcB_nifs1U41im5) <br>
+
 
 **Outros**
