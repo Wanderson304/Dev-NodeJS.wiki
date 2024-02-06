@@ -4,7 +4,7 @@
 [Entendendo o mundo dos Microsserviços com Rodrigo Branas](https://www.youtube.com/watch?v=33LxCvyU_FU) <br>
 [A base da construção de microsserviços com Node.js | Decode [#020]](https://www.youtube.com/watch?v=wcz_eDi2iIk) <br>
 [Nest.js: Javascript e Microsserviços juntos rumo as aplicações de gente grande](https://www.youtube.com/watch?v=APICqUV1PzU) <br>
-[]() <br>
 
-**Outros**
-
+[A base da construção de microsserviços com Node.js ](https://www.youtube.com/watch?v=wcz_eDi2iIk&t=1s) <br>
+[Construindo aplicação com microserviços em NodeJS](https://www.youtube.com/watch?v=dOdSaLcZJDk) <br>
+[Microservices na prática](https://www.youtube.com/watch?v=gtv9szE_P1U) <br>
