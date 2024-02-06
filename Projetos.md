@@ -12,6 +12,3 @@
 [Curso completo de APIs com Nodejs, Express + MongoDB, SQL](https://www.udemy.com/course/curso-nodejs/) <br>
 [Advanced MERN Tutorial - Inventory Management App](https://www.youtube.com/watch?v=wlxx3SCHZKk) <br>
 [Node.js E-Commerce App with REST API: Let's Build a Real-Life Example!](https://www.youtube.com/watch?v=S6Yd5cPtXr4&list=PL0g02APOH8okXhOQLOLcB_nifs1U41im5) <br>
-
-
-**Outros**
