@@ -1,0 +1,24 @@
+**Segurança**
+
+[OWASP API Security Project](https://owasp.org/www-project-api-security/) <br>
+[OWASP API Security Top 10](https://owasp.org/API-Security/) <br>
+[O que é a lista Top 10 de Segurança para APIs do OWASP?](https://www.cloudflare.com/pt-br/learning/security/api/owasp-api-security-top-10/) <br>
+
+**Cursos**
+
+[Entendendo API Web e seus Aspectos de Segurança Cibernética](https://www.youtube.com/watch?v=qHqmjvkHXzQ) <br>
+[OWASP API Security Top 10](https://www.youtube.com/watch?v=B2FVJdlthag) <br>
+[Autenticação, testes e segurança em Node.js](https://cursos.alura.com.br/formacao-avancando-nodejs) <br>
+
+**Certificações**
+
+_API Security_
+
+[Lista de certificações](https://www.apisecuniversity.com/#courses) <br>
+
+1 - [API Security Fundamentals](https://www.apisecuniversity.com/courses/api-security-fundamentals) <br>
+2 - [API Gateway Security Best Practices](https://www.apisecuniversity.com/courses/api-gateway-best-practices) <br>
+3 - [Securing API Servers](https://www.apisecuniversity.com/courses/securing-api-servers) <br>
+4 - [OWASP API Security Top 10 and Beyond!](https://www.apisecuniversity.com/courses/owasp-api-security-top-10-and-beyond) <br>
+5 - [API Penetration Testing Course](https://university.apisec.ai/offers/z9Hf6gCQ/checkout) <br>
+
