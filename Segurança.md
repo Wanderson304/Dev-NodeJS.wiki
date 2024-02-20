@@ -4,6 +4,8 @@
 [OWASP API Security Top 10](https://owasp.org/API-Security/) <br>
 [O que é a lista Top 10 de Segurança para APIs do OWASP?](https://www.cloudflare.com/pt-br/learning/security/api/owasp-api-security-top-10/) <br>
 
+Associado a [GSI-OWASP-Top-10](https://github.com/Wanderson304/GSI-OWASP-Top-10/wiki/Forma%C3%A7%C3%A3o) <br>
+
 **Cursos**
 
 [Entendendo API Web e seus Aspectos de Segurança Cibernética](https://www.youtube.com/watch?v=qHqmjvkHXzQ) <br>
