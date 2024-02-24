@@ -26,6 +26,5 @@ _API Security_
 3 - [API Security Fundamentals](https://www.apisecuniversity.com/courses/api-security-fundamentals) <br>
 4 - [API Gateway Security Best Practices](https://www.apisecuniversity.com/courses/api-gateway-best-practices) <br>
 5 - [Securing API Servers](https://www.apisecuniversity.com/courses/securing-api-servers) <br>
-
 6 - [API Penetration Testing Course](https://university.apisec.ai/offers/z9Hf6gCQ/checkout) <br>
 
