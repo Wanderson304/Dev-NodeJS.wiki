@@ -2,6 +2,7 @@
 
 [Criando uma API do Zero com NodeJs - (Guia Completo Para Iniciantes)](https://www.youtube.com/watch?v=WejbsEnvvRQ) - [[CURSO BASE]] - OK<br>
 [API Backend NodeJS + Express](https://www.youtube.com/watch?v=F81k9w8gDJs) <br>
+[REST API com Node.JS](https://www.youtube.com/playlist?list=PLWgD0gfm500EMEDPyb3Orb28i7HK5_DkR) <br>
 [[Live] Aulão de Backend Node.js + MySQ](https://www.youtube.com/watch?v=Ves-9eOWh7M) <br>
 [Crie e Faça Deploy de uma API COMPLETA com Node, TypeScript & MongoDB](https://www.youtube.com/watch?v=gU3kp7Aw0JI) <br>
 [Node.js: Crie sua primeira API RESTful com MongoDB](https://www.udemy.com/course/nodejs-crie-sua-primeira-api-restful-com-mongodb/) <br>
