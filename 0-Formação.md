@@ -9,6 +9,7 @@ OBR: Aprender o suficiente para realizar teste de API.
 1.1 - [Curso de Javascript CBF](https://www.youtube.com/watch?v=lcKo-ycLDNw&list=PLx4x_zx8csUj3IbPQ4_X5jis_SkCol3eC) - Aula 38 - 00:00:00  <br>
 2.1 - [Curso JavaScript Ninja](https://www.udemy.com/course/curso-javascript-ninja/)<br>
 
+1.0 - [Curso de Node JS](https://www.youtube.com/playlist?list=PLnex8IkmReXwCyR-cGkyy8tCVAW7fGZow) <br>
 1.1 - [Mini curso de Node.js](https://www.youtube.com/playlist?list=PLmY5AEiqDWwBHJ3i_8MDSszXXRTcFdkSu) <br>
 1.2 - [API com Node JS ](https://www.youtube.com/watch?v=_imMNCUQ6uA&list=PLZO_SqCI6cXa2kqP-q7je-BEmhcA3ybVo) <br>
 1.2 - [Curso MERN STACK](https://www.youtube.com/watch?v=xFMKYhlOtSE&list=PLf7vZ02bgXGWPYTDBP8Bd8C1rLqj0BRV3) <br>
