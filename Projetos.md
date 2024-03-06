@@ -1,6 +1,6 @@
 **Projetos**
 
-[Criando uma API do Zero com NodeJs - (Guia Completo Para Iniciantes)](https://www.youtube.com/watch?v=WejbsEnvvRQ) - [[CURSO BASE]]<br>
+[Criando uma API do Zero com NodeJs - (Guia Completo Para Iniciantes)](https://www.youtube.com/watch?v=WejbsEnvvRQ) - [[CURSO BASE]] - OK<br>
 [API Backend NodeJS + Express](https://www.youtube.com/watch?v=F81k9w8gDJs) <br>
 [[Live] Aulão de Backend Node.js + MySQ](https://www.youtube.com/watch?v=Ves-9eOWh7M) <br>
 [Crie e Faça Deploy de uma API COMPLETA com Node, TypeScript & MongoDB](https://www.youtube.com/watch?v=gU3kp7Aw0JI) <br>
