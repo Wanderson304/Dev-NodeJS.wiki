@@ -3,6 +3,7 @@
 [Criando uma API do Zero com NodeJs - (Guia Completo Para Iniciantes)](https://www.youtube.com/watch?v=WejbsEnvvRQ) - [[CURSO BASE]] - OK<br>
 [API Backend NodeJS + Express](https://www.youtube.com/watch?v=F81k9w8gDJs) <br>
 [REST API com Node.JS](https://www.youtube.com/playlist?list=PLWgD0gfm500EMEDPyb3Orb28i7HK5_DkR) <br>
+[Como criar uma API completa com NodeJS e Express | Backend - Projeto Full Stack](https://www.youtube.com/watch?v=Cdu0WJhI-d8) <br>
 [[Live] Aulão de Backend Node.js + MySQ](https://www.youtube.com/watch?v=Ves-9eOWh7M) <br>
 [Crie e Faça Deploy de uma API COMPLETA com Node, TypeScript & MongoDB](https://www.youtube.com/watch?v=gU3kp7Aw0JI) <br>
 [Node.js: Crie sua primeira API RESTful com MongoDB](https://www.udemy.com/course/nodejs-crie-sua-primeira-api-restful-com-mongodb/) <br>
@@ -12,6 +13,7 @@
 
 [INCRÍVEL! CONSULTAR CNPJ VIA API | GUIA COMPLETO!](https://www.youtube.com/watch?v=-LVUHYw2v9g) <br>
 [APRENDA FETCH API DE JAVASCRIPT COM PROJETO](https://www.youtube.com/watch?v=qIGYM4S8x50) <br>
+
 
 [NodeJs How to upload Files + uploading to AWS S3 using Express, Multer](https://www.youtube.com/watch?v=jwp4U6v-3h4) <br>
 [Docker + Node.js/express tutorial: Building dev/prod workflow with docker and Node.js](https://www.youtube.com/watch?v=gm_L69NHuHM) <br>
