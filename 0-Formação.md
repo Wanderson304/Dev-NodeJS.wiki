@@ -12,6 +12,7 @@ OBR: Aprender o suficiente para realizar teste de API.
 1.0 - [Curso de Node JS](https://www.youtube.com/watch?v=05WeJCU8CJ4&list=PLnex8IkmReXwCyR-cGkyy8tCVAW7fGZow) - [[Curso base]] - Aula 01 - ... <br>
 1.1 - [Mini curso de Node.js](https://www.youtube.com/playlist?list=PLmY5AEiqDWwBHJ3i_8MDSszXXRTcFdkSu) <br>
 1.2 - [API com Node JS ](https://www.youtube.com/watch?v=_imMNCUQ6uA&list=PLZO_SqCI6cXa2kqP-q7je-BEmhcA3ybVo) <br>
+1.2 - [Curso de Node JS - Completo](https://www.youtube.com/watch?v=XN705pQeoyU&list=PLx4x_zx8csUjFC41ev2qX5dnr-0ThpoXE&index=1) <br>
 1.2 - [Curso MERN STACK](https://www.youtube.com/watch?v=xFMKYhlOtSE&list=PLf7vZ02bgXGWPYTDBP8Bd8C1rLqj0BRV3) <br>
 
 2.0 - [Curso completo de APIs com Nodejs, Express + MongoDB, SQL](https://www.udemy.com/course/curso-nodejs/) <br>
