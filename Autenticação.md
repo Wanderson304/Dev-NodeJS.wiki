@@ -8,6 +8,7 @@
 
 [Autenticação por Token | Dias de Dev](https://www.youtube.com/watch?v=MZetkcs2xIo) <br>
 [AUTENTICAÇÃO e AUTORIZAÇÃO em APIs Node.js com Fastify e JWT na prática ](https://www.youtube.com/watch?v=7RBQqUjMbgw) <br>
+[Como criar controle de acesso de usuário com NodeJS](https://www.youtube.com/watch?v=TGCwB9oMR0o) <br>
 
 **CORS**
 
