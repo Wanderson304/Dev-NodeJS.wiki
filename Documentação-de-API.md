@@ -7,5 +7,6 @@
 [Como documentar APIs](https://www.youtube.com/watch?v=aJf7-1toZGA)<br>
 [Documentação com Redocly, Swagger em NodeJS](https://www.youtube.com/watch?v=0tWZReiIsQk) <br>
 [Nodejs - Documentando uma api com Swagger](https://www.youtube.com/watch?v=-vpA4xNqLw0)<br>
+[Como documentar APIs com OpenAPI e Swagger](https://www.youtube.com/watch?v=4AdvGglL0wY) <br>
 
 
