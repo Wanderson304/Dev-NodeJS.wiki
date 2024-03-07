@@ -1,0 +1,11 @@
+**Documentação de API**
+
+[Nodejs - Criando documentação com Swagger - Code/drops #85](https://www.youtube.com/watch?v=WhFx2heoFrA) <br>
+[Gerando Documentação de API AUTOMATICAMENTE! ⚙️⚙️⚙️ | theWiseDev Automate](https://www.youtube.com/watch?v=iPNfCADXylc) <br>
+[Como documentar a sua API com SWAGGER em NODEJS](https://www.youtube.com/watch?v=R20DwsB74L4) <br>
+
+[Como documentar APIs](https://www.youtube.com/watch?v=aJf7-1toZGA)<br>
+[Documentação com Redocly, Swagger em NodeJS](https://www.youtube.com/watch?v=0tWZReiIsQk) <br>
+[Nodejs - Documentando uma api com Swagger](https://www.youtube.com/watch?v=-vpA4xNqLw0)<br>
+
+
