@@ -13,7 +13,7 @@ Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenh
 [Criando APIs testáveis com Node.js (Design Patterns)](https://www.youtube.com/watch?v=XmcZyCRtHqw) <br>
 [Node js Design Patterns: Singleton](https://www.youtube.com/watch?v=MPbybQdqcrE) <br>
 
-**Princípios 5 SOLID**
+**Princípios de SOLID**
 
 [SOLID: os primeiros 5 princípios do design orientado a objeto](https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design-pt) <br>
 [Os Princípios do SOLID](https://medium.com/@jonesroberto/os-princ%C3%ADpios-do-solid-2c92f75c6276) <br>
