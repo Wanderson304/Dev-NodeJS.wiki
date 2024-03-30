@@ -3,6 +3,7 @@
 
 Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/Design-Patterns) <br>
 
+[Padrões de Projeto (Design Patterns - GoF) ](https://www.youtube.com/watch?v=MqddY6Ochkc&list=PLbIBj8vQhvm0VY5YrMrafWaQY2EnJ3j8H) <br>
 [Design Patterns na prática. Tudo que você precisa saber](https://www.youtube.com/watch?v=kE8H6-z6x_8&pp=ygUZY3Vyc28gUGF0dGVybnMgU2luZ2xldG9uIA%3D%3D) <br>
 [Node js Design Patterns](https://www.youtube.com/watch?v=MPbybQdqcrE&list=PLz_YTBuxtxt6VztyaXV744eAe2X8Eczar) <br>
 [Padrões de projeto em Node.js](https://medium.com/@techsuneel99/design-patterns-in-node-js-31211904903e)<br>
