@@ -13,6 +13,15 @@ Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenh
 [Criando APIs testáveis com Node.js (Design Patterns)](https://www.youtube.com/watch?v=XmcZyCRtHqw) <br>
 [Node js Design Patterns: Singleton](https://www.youtube.com/watch?v=MPbybQdqcrE) <br>
 
+**Princípios 5 SOLID**
+
+[SOLID: os primeiros 5 princípios do design orientado a objeto](https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design-pt) <br>
+[Os Princípios do SOLID](https://medium.com/@jonesroberto/os-princ%C3%ADpios-do-solid-2c92f75c6276) <br>
+[SOLID fica FÁCIL com Essas Ilustrações](https://www.youtube.com/watch?v=6SfrO3D4dHM) <br>
+[Princípios SOLID em uma API REST com Node.js e TypeScript](https://www.youtube.com/watch?v=vAV4Vy4jfkc) <br>
+[Construindo APIs Node.js escaláveis com SOLID + TDD - Decode](https://www.youtube.com/watch?v=mjBsii0eiuI) <br>
+[Crie e Faça Deploy de uma API COMPLETA com Node, TypeScript & MongoDB](https://www.youtube.com/watch?v=gU3kp7Aw0JI&t=1033s) <br>
+
 **_Design Patterns Singleton_**
 
 [Doc Singleton](https://refactoring.guru/pt-br/design-patterns/singleton) <br>
