@@ -4,6 +4,7 @@
 Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/Design-Patterns) <br>
 
 [Design Patterns na prática. Tudo que você precisa saber](https://www.youtube.com/watch?v=kE8H6-z6x_8&pp=ygUZY3Vyc28gUGF0dGVybnMgU2luZ2xldG9uIA%3D%3D) <br>
+[Node js Design Patterns](https://www.youtube.com/watch?v=MPbybQdqcrE&list=PLz_YTBuxtxt6VztyaXV744eAe2X8Eczar) <br>
 [Padrões de projeto em Node.js](https://medium.com/@techsuneel99/design-patterns-in-node-js-31211904903e)<br>
 [Node js Design Patterns: Factory](https://www.youtube.com/watch?v=xqf4tZu2zmM) <br>
 [Repository Pattern e o poder do desacoplamento em grandes aplicações](https://www.youtube.com/watch?v=J-UIdgp1q14) <br>
@@ -25,6 +26,9 @@ Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenh
 [Doc Factory](https://refactoring.guru/pt-br/design-patterns/factory-method) <br>
 
 [Node js Design Patterns: Factory](https://www.youtube.com/watch?v=xqf4tZu2zmM) <br>
+[JAVASCRIPT FACTORY: O que é? Como utilizar? - Design Patterns](https://www.youtube.com/watch?v=7Wk4dYkr8ZY) <br>
+[Padrões Método Fábrica e Fábrica Abstrata (Parte 1 - Factory Method)](https://www.youtube.com/watch?v=vY6r2s4rZyk) <br>
+[O padrão Fábrica Abstrata (Abstract Factory)](https://www.youtube.com/watch?v=75nZ8IUfMPE) <br>
 
 **_Design Patterns Middleware_**
 
