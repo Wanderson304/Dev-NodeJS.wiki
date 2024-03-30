@@ -9,17 +9,17 @@ Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenh
 [Criando APIs testáveis com Node.js (Design Patterns)](https://www.youtube.com/watch?v=XmcZyCRtHqw) <br>
 [Node js Design Patterns: Singleton](https://www.youtube.com/watch?v=MPbybQdqcrE) <br>
 
-**_Design Factory_**
-
-[Doc Factory](https://refactoring.guru/pt-br/design-patterns/factory-method) <br>
-
-[Node js Design Patterns: Factory](https://www.youtube.com/watch?v=xqf4tZu2zmM) <br>
-
-**_Design Singleton_**
+**_Design Patterns Singleton_**
 
 [Doc Singleton](https://refactoring.guru/pt-br/design-patterns/singleton) <br>
 
 [Node js Design Patterns: Singleton](https://www.youtube.com/watch?v=MPbybQdqcrE) <br>
+
+**_Design Patterns Factory_**
+
+[Doc Factory](https://refactoring.guru/pt-br/design-patterns/factory-method) <br>
+
+[Node js Design Patterns: Factory](https://www.youtube.com/watch?v=xqf4tZu2zmM) <br>
 
 **Outros**
 
