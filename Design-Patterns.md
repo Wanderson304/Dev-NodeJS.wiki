@@ -3,6 +3,7 @@
 
 Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/Design-Patterns) <br>
 
+[Design Patterns na prática. Tudo que você precisa saber](https://www.youtube.com/watch?v=kE8H6-z6x_8&pp=ygUZY3Vyc28gUGF0dGVybnMgU2luZ2xldG9uIA%3D%3D) <br>
 [Padrões de projeto em Node.js](https://medium.com/@techsuneel99/design-patterns-in-node-js-31211904903e)<br>
 [Node js Design Patterns: Factory](https://www.youtube.com/watch?v=xqf4tZu2zmM) <br>
 [Repository Pattern e o poder do desacoplamento em grandes aplicações](https://www.youtube.com/watch?v=J-UIdgp1q14) <br>
@@ -15,12 +16,25 @@ Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenh
 [Doc Singleton](https://refactoring.guru/pt-br/design-patterns/singleton) <br>
 
 [Node js Design Patterns: Singleton](https://www.youtube.com/watch?v=MPbybQdqcrE) <br>
+[Design Patterns - Conheça o Singleton, o Padrão de Projetos mais cobrado em Concursos Públicos de TI](https://www.youtube.com/watch?v=BBywfIrmd5M) <br>
+[Aprenda PRA VALER o padrão SINGLETON e suas DESVANTAGENS!](https://www.youtube.com/watch?v=jInj68kINGE) <br>
+[Tudo sobre o Design Pattern Singleton](https://www.youtube.com/watch?v=IXgE3jmwdk0&t=150s) <br>
 
 **_Design Patterns Factory_**
 
 [Doc Factory](https://refactoring.guru/pt-br/design-patterns/factory-method) <br>
 
 [Node js Design Patterns: Factory](https://www.youtube.com/watch?v=xqf4tZu2zmM) <br>
+
+**_Design Patterns Middleware_**
+
+[Doc Middleware](https://expressjs.com/pt-br/guide/using-middleware.html) <br>
+
+[Middlewares](https://pt.slideshare.net/vmelorocha/middlewares) <br>
+[Entendendo o middleware pattern em Node.js](https://imasters.com.br/desenvolvimento/entendendo-o-middleware-pattern-em-node-js) <br>
+[TRABALHO DE MIDDLEWARE EXPRESS.JS E SEUS BENEFÍCIOS](https://acervolima.com/trabalho-de-middleware-express-js-e-seus-beneficios/#google_vignette) <br>
+[NodeJs - Aprenda de uma vez por todas como usar Middleware no Express | Starter](https://www.youtube.com/watch?v=DMpfNXiPkSQ) <br>
+[NodeJS - Entendendo os Middlewares](https://www.youtube.com/watch?v=UjQ0o3dudQo) <br>
 
 **Outros**
 
