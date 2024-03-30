@@ -22,15 +22,6 @@ Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenh
 [Construindo APIs Node.js escaláveis com SOLID + TDD - Decode](https://www.youtube.com/watch?v=mjBsii0eiuI) <br>
 [Crie e Faça Deploy de uma API COMPLETA com Node, TypeScript & MongoDB](https://www.youtube.com/watch?v=gU3kp7Aw0JI&t=1033s) <br>
 
-**_Design Patterns Singleton_**
-
-[Doc Singleton](https://refactoring.guru/pt-br/design-patterns/singleton) <br>
-
-[Node js Design Patterns: Singleton](https://www.youtube.com/watch?v=MPbybQdqcrE) <br>
-[Design Patterns - Conheça o Singleton, o Padrão de Projetos mais cobrado em Concursos Públicos de TI](https://www.youtube.com/watch?v=BBywfIrmd5M) <br>
-[Aprenda PRA VALER o padrão SINGLETON e suas DESVANTAGENS!](https://www.youtube.com/watch?v=jInj68kINGE) <br>
-[Tudo sobre o Design Pattern Singleton](https://www.youtube.com/watch?v=IXgE3jmwdk0&t=150s) <br>
-
 **_Design Patterns Factory_**
 
 [Doc Factory](https://refactoring.guru/pt-br/design-patterns/factory-method) <br>
@@ -39,6 +30,15 @@ Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenh
 [JAVASCRIPT FACTORY: O que é? Como utilizar? - Design Patterns](https://www.youtube.com/watch?v=7Wk4dYkr8ZY) <br>
 [Padrões Método Fábrica e Fábrica Abstrata (Parte 1 - Factory Method)](https://www.youtube.com/watch?v=vY6r2s4rZyk) <br>
 [O padrão Fábrica Abstrata (Abstract Factory)](https://www.youtube.com/watch?v=75nZ8IUfMPE) <br>
+
+**_Design Patterns Singleton_**
+
+[Doc Singleton](https://refactoring.guru/pt-br/design-patterns/singleton) <br>
+
+[Node js Design Patterns: Singleton](https://www.youtube.com/watch?v=MPbybQdqcrE) <br>
+[Design Patterns - Conheça o Singleton, o Padrão de Projetos mais cobrado em Concursos Públicos de TI](https://www.youtube.com/watch?v=BBywfIrmd5M) <br>
+[Aprenda PRA VALER o padrão SINGLETON e suas DESVANTAGENS!](https://www.youtube.com/watch?v=jInj68kINGE) <br>
+[Tudo sobre o Design Pattern Singleton](https://www.youtube.com/watch?v=IXgE3jmwdk0&t=150s) <br>
 
 **_Design Patterns Middleware_**
 
