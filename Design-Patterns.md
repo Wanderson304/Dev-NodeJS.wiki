@@ -3,6 +3,17 @@
 
 Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/Design-Patterns) <br>
 
+**Princípios de SOLID**
+
+[SOLID: os primeiros 5 princípios do design orientado a objeto](https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design-pt) <br>
+[Os Princípios do SOLID](https://medium.com/@jonesroberto/os-princ%C3%ADpios-do-solid-2c92f75c6276) <br>
+[SOLID fica FÁCIL com Essas Ilustrações](https://www.youtube.com/watch?v=6SfrO3D4dHM) - OK <br>
+[Princípios SOLID em uma API REST com Node.js e TypeScript](https://www.youtube.com/watch?v=vAV4Vy4jfkc) <br>
+[Construindo APIs Node.js escaláveis com SOLID + TDD - Decode](https://www.youtube.com/watch?v=mjBsii0eiuI) <br>
+[Crie e Faça Deploy de uma API COMPLETA com Node, TypeScript & MongoDB](https://www.youtube.com/watch?v=gU3kp7Aw0JI&t=1033s) <br>
+
+**Introdução a Design Patterns**
+
 [Um Guia Para Design Patterns em JavaScript](https://medium.com/@pedrofullstack/um-guia-para-design-patterns-em-javascript-171ca3c24dd6) <br>
 [Padrões de Projeto (Design Patterns - GoF) ](https://www.youtube.com/watch?v=MqddY6Ochkc&list=PLbIBj8vQhvm0VY5YrMrafWaQY2EnJ3j8H) <br>
 [Design Patterns na prática. Tudo que você precisa saber](https://www.youtube.com/watch?v=kE8H6-z6x_8&pp=ygUZY3Vyc28gUGF0dGVybnMgU2luZ2xldG9uIA%3D%3D) <br>
@@ -13,15 +24,6 @@ Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenh
 [NodeJs, Typescript, TDD, DDD, Clean Architecture e SOLID](https://www.udemy.com/course/tdd-com-mango/) <br>
 [Criando APIs testáveis com Node.js (Design Patterns)](https://www.youtube.com/watch?v=XmcZyCRtHqw) <br>
 [Node js Design Patterns: Singleton](https://www.youtube.com/watch?v=MPbybQdqcrE) <br>
-
-**Princípios de SOLID**
-
-[SOLID: os primeiros 5 princípios do design orientado a objeto](https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design-pt) <br>
-[Os Princípios do SOLID](https://medium.com/@jonesroberto/os-princ%C3%ADpios-do-solid-2c92f75c6276) <br>
-[SOLID fica FÁCIL com Essas Ilustrações](https://www.youtube.com/watch?v=6SfrO3D4dHM) <br>
-[Princípios SOLID em uma API REST com Node.js e TypeScript](https://www.youtube.com/watch?v=vAV4Vy4jfkc) <br>
-[Construindo APIs Node.js escaláveis com SOLID + TDD - Decode](https://www.youtube.com/watch?v=mjBsii0eiuI) <br>
-[Crie e Faça Deploy de uma API COMPLETA com Node, TypeScript & MongoDB](https://www.youtube.com/watch?v=gU3kp7Aw0JI&t=1033s) <br>
 
 **_Design Patterns Factory_**
 
