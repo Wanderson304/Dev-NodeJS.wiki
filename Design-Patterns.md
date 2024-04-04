@@ -25,7 +25,7 @@ Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenh
 [Criando APIs testáveis com Node.js (Design Patterns)](https://www.youtube.com/watch?v=XmcZyCRtHqw) <br>
 [Node js Design Patterns: Singleton](https://www.youtube.com/watch?v=MPbybQdqcrE) <br>
 
-**Opções de Design Patterns**
+**Opções de Design Patterns** - [[Escolhido]] 
 
 **_Design Patterns Factory_**
 
