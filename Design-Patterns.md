@@ -35,6 +35,7 @@ Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenh
 [JAVASCRIPT FACTORY: O que é? Como utilizar? - Design Patterns](https://www.youtube.com/watch?v=7Wk4dYkr8ZY) <br>
 [Padrões Método Fábrica e Fábrica Abstrata (Parte 1 - Factory Method)](https://www.youtube.com/watch?v=vY6r2s4rZyk) <br>
 [O padrão Fábrica Abstrata (Abstract Factory)](https://www.youtube.com/watch?v=75nZ8IUfMPE) <br>
+[Combinação Extremamente Poderosa Para Qualquer Programador (Factory + Injeção de Dependência)](https://www.youtube.com/watch?v=uyOJ2jjBtBs) <br>
 
 **_Design Patterns Singleton_**
 
