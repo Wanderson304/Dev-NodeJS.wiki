@@ -20,4 +20,5 @@
 [Kong: o API Gateway open source listado no magic quadrant da Gartner!](https://www.youtube.com/watch?v=ovLX8e_NV2E) <br>
 [kong API gateway](https://www.youtube.com/watch?v=VZPsH7dquFg&list=PLBm4OGt1_S7aKTFWL2nKbyLcu6H2pRi2Q) <br>
 [Kong, API Gateway do docker ao kubernetes](https://www.youtube.com/watch?v=VDtZhzYvkmc) <br>
+[Entenda como Gerenciar a sua API com Kong](https://www.youtube.com/watch?v=nRws9D4FACo) <br>
 [Gerenciamento de APIs com Kong Ingress Controller](https://www.youtube.com/watch?v=V2OxLYJnb64) <br>
