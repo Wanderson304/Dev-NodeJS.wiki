@@ -9,6 +9,7 @@
 [[Live] Aulão de Backend Node.js + MySQ](https://www.youtube.com/watch?v=Ves-9eOWh7M) <br>
 [Crie e Faça Deploy de uma API COMPLETA com Node, TypeScript & MongoDB](https://www.youtube.com/watch?v=gU3kp7Aw0JI) <br>
 [Node.js: Crie sua primeira API RESTful com MongoDB](https://www.udemy.com/course/nodejs-crie-sua-primeira-api-restful-com-mongodb/) <br>
+[Como criar API com Serverless Framework, Node.js e AWS Lambda - Tutorial Prático](https://www.youtube.com/watch?v=feZac0EQJUg&t=90s) <br>
 
 [Projeto API Rest](https://www.youtube.com/watch?v=SVepTuBK4V0&list=PL29TaWXah3iaaXDFPgTHiFMBF6wQahurP) <br>
 [Projeto API Rest](https://www.youtube.com/watch?v=16ae9DEZiRA&list=PLE0DHiXlN_qqOfRvFS0BiwZXGrsKs7HFx) <br>
