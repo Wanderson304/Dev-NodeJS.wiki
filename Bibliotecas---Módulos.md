@@ -20,3 +20,12 @@
 [WPPConnect - PM2: Subindo um servidor no PM2](https://www.youtube.com/watch?v=kuSU6xON0Ac) <br>
 [PM2 - Gerente de Processo para Node.js - Gerenciamento, monitoramento, logs, e muito mais...Confira!](https://www.youtube.com/watch?v=eKJJbcQOMC4) <br>
 [Hands-on: NodeJS - PM2](https://www.youtube.com/watch?v=rFv_PRU2nrU) <br>
+
+**ESLint - Encontrar erros d epadrões**
+
+[Como deixar seu código igual ao meu (com ESLint + Prettier + Tailwind)](https://www.youtube.com/watch?v=cbSHUVSUFgY) <br>
+[Eslint para iniciantes](https://www.youtube.com/watch?v=i26sZrPj2zY) <br>
+
+
+
+
