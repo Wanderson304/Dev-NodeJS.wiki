@@ -11,7 +11,7 @@ OBR: Aprender o suficiente para realizar teste de API.
 1.0 - [Fundamentos de JavaScript](https://www.youtube.com/watch?v=hyMCPZNLXps) - [[Maratonar]] - ... <br>
 
 
-1.1 - [JavaScript-HCODE](https://www.udemy.com/course/javascript-curso-completo/learn/lecture/9911964#overview) - Aula 32 - ... <br>
+1.1 - [JavaScript-HCODE](https://www.udemy.com/course/javascript-curso-completo/learn/lecture/9911964#overview) Faça até a aula 61 / Aula 32 - ... <br>
 1.1 - [Curso de Javascript CBF](https://www.youtube.com/watch?v=lcKo-ycLDNw&list=PLx4x_zx8csUj3IbPQ4_X5jis_SkCol3eC) - Aula 38 <br>
 2.1 - [Curso JavaScript Ninja](https://www.udemy.com/course/curso-javascript-ninja/)<br>
 
