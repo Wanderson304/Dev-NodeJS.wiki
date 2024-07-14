@@ -1,9 +1,9 @@
 **Projetos**
 
 [Criando uma API do Zero com NodeJs - (Guia Completo Para Iniciantes)](https://www.youtube.com/watch?v=WejbsEnvvRQ) - [[CURSO BASE]] - OK<br>
+[Como sair do ZERO em Node.js em apenas UMA aula](https://www.youtube.com/watch?v=hHM-hr9q4mo) - ... <br>
 [API Backend NodeJS + Express](https://www.youtube.com/watch?v=F81k9w8gDJs) <br>
 [REST API com Node.JS](https://www.youtube.com/playlist?list=PLWgD0gfm500EMEDPyb3Orb28i7HK5_DkR) <br>
-[Como sair do ZERO em Node.js em apenas UMA aula](https://www.youtube.com/watch?v=hHM-hr9q4mo) <br>
 [Criando uma API de controle de Acesso com NODE JS](https://www.youtube.com/watch?v=xgInU-bnG3Q) <br>
 [Como criar uma API completa com NodeJS e Express | Backend - Projeto Full Stack](https://www.youtube.com/watch?v=Cdu0WJhI-d8) <br>
 [[Live] Aulão de Backend Node.js + MySQ](https://www.youtube.com/watch?v=Ves-9eOWh7M) <br>
