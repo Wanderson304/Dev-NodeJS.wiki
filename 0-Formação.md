@@ -59,3 +59,4 @@ Associado a [Nodejs/Projetos](https://github.com/Wanderson304/Dev-NodeJS/wiki/Pr
 **Outros**
 
 [NodeJs, Typescript, TDD, DDD, Clean Architecture e SOLID](https://www.udemy.com/course/tdd-com-mango/) <br>
+[Criando uma API Fake com JSON-SERVER](https://www.youtube.com/watch?v=UpEa8LWrPlQ) - [[TOP]]<br>
