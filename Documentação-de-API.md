@@ -8,6 +8,6 @@
 [Documentação com Redocly, Swagger em NodeJS](https://www.youtube.com/watch?v=0tWZReiIsQk) <br>
 [Nodejs - Documentando uma api com Swagger](https://www.youtube.com/watch?v=-vpA4xNqLw0)<br>
 [Como documentar APIs com OpenAPI e Swagger](https://www.youtube.com/watch?v=4AdvGglL0wY) <br>
-[Criando uma API Fake com JSON-SERVER](https://www.youtube.com/watch?v=UpEa8LWrPlQ) <br>
+[Criando uma API Fake com JSON-SERVER](https://www.youtube.com/watch?v=UpEa8LWrPlQ) - [[TOP]]<br>
 
 
