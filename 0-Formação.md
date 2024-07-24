@@ -61,3 +61,4 @@ Associado a [Nodejs/Projetos](https://github.com/Wanderson304/Dev-NodeJS/wiki/Pr
 
 [NodeJs, Typescript, TDD, DDD, Clean Architecture e SOLID](https://www.udemy.com/course/tdd-com-mango/) <br>
 [Criando uma API Fake com JSON-SERVER](https://www.youtube.com/watch?v=UpEa8LWrPlQ) - [[TOP]]<br>
+[10 APIs grátis e legais para você consumir](https://medium.com/reactbrasil/10-apis-gr%C3%A1tis-e-legais-para-voc%C3%AA-consumir-69141988ea0b) <br>
