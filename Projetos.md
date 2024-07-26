@@ -1,7 +1,7 @@
 **Projetos**
 
 [Criando uma API do Zero com NodeJs - (Guia Completo Para Iniciantes)](https://www.youtube.com/watch?v=WejbsEnvvRQ) - [[CURSO BASE]] - OK<br>
-[Como sair do ZERO em Node.js em apenas UMA aula](https://www.youtube.com/watch?v=hHM-hr9q4mo) - [[CURSO BASE]] - 00:50:00 <br>
+[Como sair do ZERO em Node.js em apenas UMA aula](https://www.youtube.com/watch?v=hHM-hr9q4mo) - [[CURSO BASE]] - 01:03:50 <br>
 [API Backend NodeJS + Express](https://www.youtube.com/watch?v=F81k9w8gDJs) <br>
 [REST API com Node.JS](https://www.youtube.com/playlist?list=PLWgD0gfm500EMEDPyb3Orb28i7HK5_DkR) <br>
 [Node.js e MySQL - 2023 - Projeto Cadastro](https://www.youtube.com/playlist?list=PLWXw8Gu52TRI5NJmexwA9qco33goFxbHK) <br>
