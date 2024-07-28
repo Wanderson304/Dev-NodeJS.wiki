@@ -3,5 +3,10 @@
 Associado a [Padrão de API Open API](https://github.com/Wanderson304/Dev-NodeJS/wiki/Padr%C3%A3o-Open-API) <br>
 Associado a [Documentação de API](https://github.com/Wanderson304/Dev-NodeJS/wiki/Documenta%C3%A7%C3%A3o-de-API) <br>
 
-[Doc de API no modelo de arquitetura REST](https://dev.delivery/documentacao-api-rest/)<br>
+[Tipos de arquitetura de API: conheça os 6 principais ](https://blog.brq.com/tipos-arquitetura-api/)<br>
+[As 6 Arquiteturas de API mais procuradas](https://medium.com/havanlabs/as-6-arquiteturas-de-api-mais-procuradas-25128fdbcd72) <br>
+[Padrão de Arquitetura REST](https://docs.melhorenvio.com.br/docs/conceitos-gerais-do-melhor-envio) <br>
+[Arquitetura de API: confira 4 melhores práticas](https://blog.engdb.com.br/arquitetura-de-api/) <br>
+[projeto arquitetura de API Rest](https://bdm.unb.br/bitstream/10483/27278/1/2020_LucasCamposJorge_tcc.pdf) <br>
+
 
