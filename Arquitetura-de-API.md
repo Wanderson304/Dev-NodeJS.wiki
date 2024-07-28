@@ -9,5 +9,9 @@ Associado a [Arquitetura de Software](https://github.com/Wanderson304/Engenharia
 [Padrão de Arquitetura REST](https://docs.melhorenvio.com.br/docs/conceitos-gerais-do-melhor-envio) <br>
 [Arquitetura de API: confira 4 melhores práticas](https://blog.engdb.com.br/arquitetura-de-api/) <br>
 [projeto arquitetura de API Rest](https://bdm.unb.br/bitstream/10483/27278/1/2020_LucasCamposJorge_tcc.pdf) <br>
+[Arquitetura REST API - Funcionamento real com explicação fácil](https://www.youtube.com/watch?v=MgfyhrDfMhM) <br>
+[O que é API? REST e RESTful? | Mayk Brito](https://www.youtube.com/watch?v=ghTrp1x_1As) <br>
+[ que é uma API REST? Entenda tudo sobre API, HTTP e RESTful](https://www.youtube.com/watch?v=9SbUPqKEWcY) <br>
+
 
 
