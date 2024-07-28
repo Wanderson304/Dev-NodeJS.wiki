@@ -1,6 +1,8 @@
 
 **Cursos**
 
+Associado a [Segurança de API - GSI-OWASP-Top-10-AP /Formação](https://github.com/Wanderson304/GSI-OWASP-Top-10-API/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+
 OBR: Aprender o suficiente para realizar teste de API.
 
 0.0 - [Curso de JavaScript 00](https://www.youtube.com/watch?v=c_ZCzdMUlxk&list=PLm-VCNNTu3LnlPhqxx03kvjQd3qF6EBdz&index=2) - OK <br>
