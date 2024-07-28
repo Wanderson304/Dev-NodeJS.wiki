@@ -2,6 +2,7 @@
 
 Associado a [Padrão de API Open API](https://github.com/Wanderson304/Dev-NodeJS/wiki/Padr%C3%A3o-Open-API) <br>
 Associado a [Documentação de API](https://github.com/Wanderson304/Dev-NodeJS/wiki/Documenta%C3%A7%C3%A3o-de-API) <br>
+Associado a [Arquitetura de Software](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/4.1-Architecture) <br>
 
 [Tipos de arquitetura de API: conheça os 6 principais ](https://blog.brq.com/tipos-arquitetura-api/)<br>
 [As 6 Arquiteturas de API mais procuradas](https://medium.com/havanlabs/as-6-arquiteturas-de-api-mais-procuradas-25128fdbcd72) <br>
