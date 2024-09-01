@@ -17,6 +17,11 @@
 [????]() <br>
 [????]() <br>
 
+**Extensões**
+
+[VSCode: extensões mais usadas](https://www.alura.com.br/artigos/vscode-extensoes-mais-usadas?srsltid=AfmBOoqIPKddMsC5pjV3WyRiFoOoHg3jkFiPYFarsWB6ygaLBGBJIvwE) <br>
+[As 30 Principais Extensões do VS Code para uma Experiência de Programação Aprimorada](https://kinsta.com/pt/blog/extensoes-vscode-extensions/) <br>
+
 **Outros**
 
 [????]() <br>
