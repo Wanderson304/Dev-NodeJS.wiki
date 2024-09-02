@@ -10,7 +10,7 @@ OBR: Aprender o suficiente para realizar teste de API.
 1.0 - [Javascript & Node.js: Do baixo ao alto nível](https://www.youtube.com/watch?v=M6wLBpzSvqw) - OK  <br>
 1.0 - [Aprenda JavaScript em Menos de 1 hora - Parte 1](https://www.youtube.com/watch?v=i3Fi6_J_xnM) - OK <br>
 1.0 - [Aprenda JavaScript em Menos de 1 hora - Parte 2](https://www.youtube.com/watch?v=XsT26Ts4QZM) - OK <br>
-1.0 - [Fundamentos de JavaScript](https://www.youtube.com/watch?v=hyMCPZNLXps) - [[Maratonar]] - ... <br>
+1.0 - [Fundamentos de JavaScript](https://www.youtube.com/watch?v=hyMCPZNLXps) - [[Maratonar]] - 00:40:00 <br>
 1.0 - [Programação Orietada a Objeto - JavaScript](https://www.youtube.com/watch?v=KNZQsRXJPgY&list=PLjbgOM5FYMGijPskfY-dF4uR_vpQDjRk9) <br>
 1.0 - [Curso de PPO](https://github.com/Wanderson304/Dev-NodeJS/wiki/PPO) <br>
 
