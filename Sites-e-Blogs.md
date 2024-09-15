@@ -1,5 +1,6 @@
 **Sites e Blogs**
 
+[Dev Rodrigo Branas](https://www.youtube.com/@RodrigoBranas/featured) - [[TOP]] <br>
 [Hoda de codar](https://www.youtube.com/@MatheusBattisti/featured) - [[TOP]]<br> 
 [Erickwendel](https://cursos.erickwendel.com.br/?origin=timeline) <br>
 [Celke](https://www.youtube.com/c/CelkeBr) <br>
