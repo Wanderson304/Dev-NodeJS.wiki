@@ -6,7 +6,7 @@
 
 Associado a [Architecture](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/4.1-Architecture) <br>
 
-[Curso Negócios Online - Arquiteturas Orientadas a Serviços](https://www.youtube.com/watch?v=AZBQVTNVnLU) <br>
+[Curso Negócios Online - Arquiteturas Orientadas a Serviços](https://www.youtube.com/watch?v=AZBQVTNVnLU) - OK<br>
 [Arquitetura Orientada a Serviços (SOA) - Aula Concurso TSE UNIFICADO - Analista em TI](https://www.youtube.com/watch?v=9yyqbUsWDEg) <br>
 [Bootcamp - Engenharia de SW - Arquitetura Orientada a Serviço - Aula 01](https://www.youtube.com/watch?v=_aVMxx6kq2A) <br>
 [Bootcamp - Engenharia de SW - Arquitetura Orientada a Serviço - aula 02](https://www.youtube.com/watch?v=S2b29tiXLPc) <br>
