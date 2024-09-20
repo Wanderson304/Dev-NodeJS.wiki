@@ -4,6 +4,8 @@
 [Doc SOA II](https://www.ibm.com/docs/pt-br/bpm/8.6.0?topic=designer-service-oriented-architecture) <br>
 [Doc SOA III](https://bccdev.ime.usp.br/tccs/2006/filipemadeira/monografia.pdf) <br>
 
+Associado a [Architecture](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/4.1-Architecture) <br>
+
 [Curso Negócios Online - Arquiteturas Orientadas a Serviços](https://www.youtube.com/watch?v=AZBQVTNVnLU) <br>
 [Arquitetura Orientada a Serviços (SOA) - Aula Concurso TSE UNIFICADO - Analista em TI](https://www.youtube.com/watch?v=9yyqbUsWDEg) <br>
 [Bootcamp - Engenharia de SW - Arquitetura Orientada a Serviço - Aula 01](https://www.youtube.com/watch?v=_aVMxx6kq2A) <br>
