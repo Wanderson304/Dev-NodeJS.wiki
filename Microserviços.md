@@ -1,5 +1,6 @@
 **Microserviços**
 
+[Arquitetura de Microsserviços - Diagrama Detalhado de uma solução de API GATEWAY](https://www.youtube.com/watch?v=OTZm3JpU7_8) <br>
 [Code Challenge: Micro-serviços com Node e Kafka](https://www.youtube.com/watch?v=-H8pD7sMcfo) <br>
 [Entendendo o mundo dos Microsserviços com Rodrigo Branas](https://www.youtube.com/watch?v=33LxCvyU_FU) <br>
 [A base da construção de microsserviços com Node.js | Decode [#020]](https://www.youtube.com/watch?v=wcz_eDi2iIk) <br>
