@@ -21,5 +21,5 @@ _**MVC ARCHITECTURE**_
 [Criamos um servidor de API Node.js com estrutura de pastas MVC e banco de dados SQL Server](https://www.youtube.com/watch?v=b1uOll18Jg0) <br>
 [Nodejs-Express-Mysql (MVC) crud app](https://www.youtube.com/watch?v=epx7VfdjaMc&list=PLwu_zulI7CDNdk0dPzRiUUoBWhqzBSAso) <br>
 
-**Outros**
+Siga para [Design Patterns](https://github.com/Wanderson304/Dev-NodeJS/wiki/00-Design-Patterns) <br>
 
