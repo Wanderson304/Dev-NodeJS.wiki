@@ -29,6 +29,7 @@ OBR: Aprender o suficiente para realizar teste de API.
 3.0 - [Curso Completo do Desenvolvedor NodeJS e MongoDB](https://www.udemy.com/course/curso-completo-do-desenvolvedor-nodejs/) <br> 
 3.1 - [Node.js do Zero a Maestria com diversos Projetos](https://www.udemy.com/course/nodejs-do-zero-a-maestria-com-diversos-projetos/) <br>
 3.2 - [Formação APIs com Node.js e Express](https://www.alura.com.br/formacao-node-js-express) - [[Foco]] <br>
+3.4 - [Criando APIs testáveis com Clean Architecture, JS e Node.js](https://www.udemy.com/course/clean-architecture-com-javascript-e-nodejs/?couponCode=OF83024E) <br>
 
 Associado a [Engenharia de Software Ageis](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 Associado a [MongoDB](https://github.com/Wanderson304/MongoDB/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
