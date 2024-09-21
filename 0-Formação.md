@@ -35,7 +35,6 @@ Associado a [Engenharia de Software Ageis](https://github.com/Wanderson304/Engen
 Associado a [MongoDB](https://github.com/Wanderson304/MongoDB/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Nodejs/Projetos](https://github.com/Wanderson304/Dev-NodeJS/wiki/Projetos) <br>
 
-
 **Projetos**
 
 0 - [Criando uma API do Zero - NodeJS](https://www.youtube.com/watch?v=Q9oVStZ1DJA) - OK [[TOP]]<br>
@@ -51,6 +50,8 @@ Associado a [Nodejs/Projetos](https://github.com/Wanderson304/Dev-NodeJS/wiki/Pr
 10 - [Crie uma API RESTful com Node.js e MongoDB | CRUD com Node, Express e Mongoose](https://www.youtube.com/watch?v=K5QaTfE5ylk) <br>
 11 - [Nodejs Mongodb CRUD (Desarrollo y Despliegue), Aplicación web desde Cero](https://www.youtube.com/watch?v=I-MhmB5B6Zk) <br>
 12 - [Aula 01 - Desenvolvendo uma API com Node.js e TypeScript](https://www.youtube.com/watch?v=rNMEb9WvpEw) <br>
+
+Siga para [Projetos](https://github.com/Wanderson304/Dev-NodeJS/wiki/Projetos) <br>
 
 **Projetos Web**
 
