@@ -1,6 +1,6 @@
 **Architecture**
 
-Associado a [Clean-Architecture](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/Clean-Architecture) <br>
+Associado a [Architecture](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/4.1-Architecture) <br>
 
 _**CLEAN ARCHITECTURE**_
 
