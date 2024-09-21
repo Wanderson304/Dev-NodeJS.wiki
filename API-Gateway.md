@@ -22,3 +22,5 @@
 [Kong, API Gateway do docker ao kubernetes](https://www.youtube.com/watch?v=VDtZhzYvkmc) <br>
 [Entenda como Gerenciar a sua API com Kong](https://www.youtube.com/watch?v=nRws9D4FACo) <br>
 [Gerenciamento de APIs com Kong Ingress Controller](https://www.youtube.com/watch?v=V2OxLYJnb64) <br>
+
+Siga para [Design Patterns](https://github.com/Wanderson304/Dev-NodeJS/wiki/00-Design-Patterns) <br>
