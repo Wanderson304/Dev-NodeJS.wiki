@@ -12,5 +12,37 @@ Associado a [Architecture](https://github.com/Wanderson304/Engenharia-de-Softwar
 [Bootcamp - Engenharia de SW - Arquitetura Orientada a Serviço - aula 02](https://www.youtube.com/watch?v=S2b29tiXLPc) <br>
 [Bootcamp - Engenharia de SW - Arquitetura Orientada a Serviço - Aula 03](https://www.youtube.com/watch?v=Kq2RPbNB6wk) <br>
 
+**SOAP**
+
+[????]() <br>
+[????]() <br>
+[????]() <br>
+
+**WSDL**
+
+[????]() <br>
+[????]() <br>
+[????]() <br>
+
+**UDDI**
+
+[????]() <br>
+[????]() <br>
+[????]() <br>
+
+**XML**
+
+[????]() <br>
+[????]() <br>
+[????]() <br>
+
+**Outros**
+
+[????]() <br>
+[????]() <br>
+[????]() <br>
+
+
+
 
 
