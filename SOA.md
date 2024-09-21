@@ -16,7 +16,8 @@ Associado a [Architecture](https://github.com/Wanderson304/Engenharia-de-Softwar
 
 [Creando un web service SOAP en 2020 con PHP](https://www.youtube.com/watch?v=Rt72TGtACLw) <br>
 [Aula de WEB SERVICES - SOAP, WSDL e UDDI | RESUMO DE TI](https://www.youtube.com/watch?v=uBJDUqRcm0A) <br>
-[[PROTOCOLO SOAP | O QUE É? TOTVS PROTHEUS | WEBSERVICE](https://www.youtube.com/watch?v=1W16wN8lIl8) <br>
+[PROTOCOLO SOAP | O QUE É? TOTVS PROTHEUS | WEBSERVICE](https://www.youtube.com/watch?v=1W16wN8lIl8) <br>
+[Interoperabilidade de Sistemas | SOAP com PHP + WSDL](https://www.youtube.com/watch?v=sCypdSzDoCQ) <br>
 [SOAP Web Service Basics](https://www.youtube.com/playlist?list=PLqq-6Pq4lTTZTYpk_1DOowOGWJMIH5T39) <br>
 
 **WSDL**
