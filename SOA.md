@@ -8,6 +8,7 @@ Associado a [Architecture](https://github.com/Wanderson304/Engenharia-de-Softwar
 
 [Curso Negócios Online - Arquiteturas Orientadas a Serviços](https://www.youtube.com/watch?v=AZBQVTNVnLU) - OK<br>
 [Arquitetura Orientada a Serviços (SOA) - Aula Concurso TSE UNIFICADO - Analista em TI](https://www.youtube.com/watch?v=9yyqbUsWDEg) <br>
+[Soa e WebServices | Detonando na Área de T.I](https://www.youtube.com/watch?v=CHK4GQff-Ts&list=PLva2C7MtgiEdf3of8O2srcidnDDcKmo1Y&index=16) <br>
 [Bootcamp - Engenharia de SW - Arquitetura Orientada a Serviço - Aula 01](https://www.youtube.com/watch?v=_aVMxx6kq2A) <br>
 [Bootcamp - Engenharia de SW - Arquitetura Orientada a Serviço - aula 02](https://www.youtube.com/watch?v=S2b29tiXLPc) <br>
 [Bootcamp - Engenharia de SW - Arquitetura Orientada a Serviço - Aula 03](https://www.youtube.com/watch?v=Kq2RPbNB6wk) <br>
