@@ -16,6 +16,7 @@ _**CLEAN ARCHITECTURE**_
 [SOLID e Design de Software na prática](https://www.youtube.com/watch?v=4oVByCJJkRI) <br>
 [API em NodeJS com Clean Architecture e TDD - Project Setup](https://www.youtube.com/watch?v=vV1wQ6GFH0A&list=PL9aKtVrF05DyEwK5kdvzrYXFdpZfj1dsG) <br>
 [Arquitetura de Software & Design de Sistemas Modernos](https://www.udemy.com/course/arquitetura-de-software-design-de-sistemas-modernos/?couponCode=OF83024E) - [[TOP]]<br>
+[Domine a Arquitetura Limpa e Hexagonal](https://www.udemy.com/course/arquitetura-limpa-e-hexagonal/?couponCode=OF83024E) <br>
 
 _**MVC ARCHITECTURE**_
 
