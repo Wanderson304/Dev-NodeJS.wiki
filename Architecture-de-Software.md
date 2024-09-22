@@ -10,6 +10,10 @@ _**CLEAN ARCHITECTURE**_
 [Clean Architecture III](https://www.youtube.com/watch?v=YaGVURjB33I) <br>
 [Clean Architecture IV](https://www.youtube.com/watch?v=BuSf7VsH064&t=1940s) <br> 
 
+[]() <br>
+[]() <br>
+[]() <br>
+
 [Clean Architecture com TypeScript & Node.js - Paulo Henrique](https://www.youtube.com/watch?v=KsMd9GrdB64) <br>
 [REST, GraphQL, Clean Architecture e TypeScript com Rodrigo Manguinho](https://www.youtube.com/watch?v=P0gpCCA8ZPs) <br>
 [NodeJs, TDD e Clean Architecture](https://www.youtube.com/playlist?list=PL9aKtVrF05DyEwK5kdvzrYXFdpZfj1dsG) <br>
