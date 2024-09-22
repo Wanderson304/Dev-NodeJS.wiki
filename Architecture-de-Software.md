@@ -15,6 +15,7 @@ _**CLEAN ARCHITECTURE**_
 [Arquitetura de Software #2 - Clean Arch PT1](https://www.youtube.com/watch?v=IHygPo7ApBw) <br>
 [Arquitetura de Software #3 - Clean Arch PT2](https://www.youtube.com/watch?v=9SHmc3VXvOU) <br>
 [Arquitetura de Software #4 - Clean Arch PT3](https://www.youtube.com/watch?v=UcqRiovLe_Q) <br>
+[Arquitetura de Software - Aplicações Modernas](https://www.youtube.com/watch?v=m34CSDQcqKk&list=PLX5vHVLPc1MkOla9Deph8BFQkP5OhDUQj&index=3) <br>
 
 [Clean Architecture com TypeScript & Node.js - Paulo Henrique](https://www.youtube.com/watch?v=KsMd9GrdB64) <br>
 [REST, GraphQL, Clean Architecture e TypeScript com Rodrigo Manguinho](https://www.youtube.com/watch?v=P0gpCCA8ZPs) <br>
