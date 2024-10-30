@@ -70,6 +70,7 @@ Siga para [Projetos](https://github.com/Wanderson304/Dev-NodeJS/wiki/Projetos) <
 [NodeJs, Typescript, TDD, DDD, Clean Architecture e SOLID](https://www.udemy.com/course/tdd-com-mango/) <br>
 [Criando uma API Fake com JSON-SERVER](https://www.youtube.com/watch?v=UpEa8LWrPlQ) - [[TOP]]<br>
 [10 APIs grátis e legais para você consumir](https://medium.com/reactbrasil/10-apis-gr%C3%A1tis-e-legais-para-voc%C3%AA-consumir-69141988ea0b) - [[TOP]]<br>
-[Conecta - APIs de Governo para Governo](https://www.gov.br/conecta/catalogo/) - [[Algumas São Livres]<br>
+[Conecta - APIs de Governo para Governo](https://www.gov.br/conecta/catalogo/) - [[Algumas São Livres Outras Privadas]<br>
+[API dados abertos](https://apidadosabertos.saude.gov.br/) - [[Acesso Livre]]<br>
 
 Siga para [Architecture](https://github.com/Wanderson304/Dev-NodeJS/wiki/Architecture) <br>
