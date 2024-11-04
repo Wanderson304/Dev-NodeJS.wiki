@@ -6,6 +6,7 @@ Associado a [Arquitetura de Software](https://github.com/Wanderson304/Engenharia
 Associado a [Microserviços](https://github.com/Wanderson304/Dev-NodeJS/wiki/Microservi%C3%A7os) <br>
 
 [Tipos de arquitetura de API: conheça os 6 principais ](https://blog.brq.com/tipos-arquitetura-api/)<br>
+[Good APIs Vs Bad APIs: 7 Tips for API Design](https://www.youtube.com/watch?v=_gQaygjm_hg) <br>
 [As 6 Arquiteturas de API mais procuradas](https://medium.com/havanlabs/as-6-arquiteturas-de-api-mais-procuradas-25128fdbcd72) <br>
 [Padrão de Arquitetura REST](https://docs.melhorenvio.com.br/docs/conceitos-gerais-do-melhor-envio) <br>
 [Arquitetura de API: confira 4 melhores práticas](https://blog.engdb.com.br/arquitetura-de-api/) <br>
