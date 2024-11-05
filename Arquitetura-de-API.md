@@ -4,6 +4,7 @@ Associado a [Web-Python/API](https://github.com/Wanderson304/Python-Web-/wiki/1.
 Associado a [Padrão de API Open API](https://github.com/Wanderson304/Dev-NodeJS/wiki/Padr%C3%A3o-Open-API) <br>
 Associado a [Documentação de API](https://github.com/Wanderson304/Dev-NodeJS/wiki/Documenta%C3%A7%C3%A3o-de-API) <br>
 Associado a [Arquitetura de Software](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/4.1-Architecture) <br>
+Associado a [System-Desig](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/4.1-System-Design) <br>
 Associado a [Microserviços](https://github.com/Wanderson304/Dev-NodeJS/wiki/Microservi%C3%A7os) <br>
 
 [Tipos de arquitetura de API: conheça os 6 principais ](https://blog.brq.com/tipos-arquitetura-api/)<br>
