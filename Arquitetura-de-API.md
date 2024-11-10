@@ -14,6 +14,7 @@ Associado a [Microserviços](https://github.com/Wanderson304/Dev-NodeJS/wiki/Mic
 [Design-first para desenvolvimento de REST APIs](https://www.youtube.com/watch?v=17p8VoovsMk) - OK <br>
 [API First Design](https://www.youtube.com/watch?v=17p8VoovsMk) <br>
 [Design de APIs](https://www.youtube.com/watch?v=vQnIX_CAUCk) <br>
+[Arquitetura de API - desenho](https://www.youtube.com/watch?v=-2WKgis1wcw&list=PLEdPHGYbHhlczOlcPd84xK2_KOwdinVEL) - [[Assistir até a aula 5]]
 
 [Design de APIs: o que é e como fazer na prática?](https://blog.engdb.com.br/design-de-apis/) <br>
 [Boas práticas no desenho de APIs REST: usando substantivos ao invés de verbos](https://www.linkedin.com/pulse/boas-pr%C3%A1ticas-desenho-de-apis-rest-usando-ao-inv%C3%A9s-verbos-cardoso/) <br>
