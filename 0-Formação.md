@@ -72,5 +72,6 @@ Siga para [Projetos](https://github.com/Wanderson304/Dev-NodeJS/wiki/Projetos) <
 [10 APIs grátis e legais para você consumir](https://medium.com/reactbrasil/10-apis-gr%C3%A1tis-e-legais-para-voc%C3%AA-consumir-69141988ea0b) - [[TOP]]<br>
 [Conecta - APIs de Governo para Governo](https://www.gov.br/conecta/catalogo/) - [[Algumas São Livres Outras Privadas]<br>
 [API dados abertos](https://apidadosabertos.saude.gov.br/) - [[Acesso Livre]]<br>
+[Mundo API](https://mundoapi.com.br/apis-publicadas/) - [[Dezenas de API públicas]] <br>
 
 Siga para [Architecture](https://github.com/Wanderson304/Dev-NodeJS/wiki/Architecture) <br>
