@@ -18,9 +18,8 @@ Associado a [Microserviços](https://github.com/Wanderson304/Dev-NodeJS/wiki/Mic
 [Design de APIs: o que é e como fazer na prática?](https://blog.engdb.com.br/design-de-apis/) <br>
 [Boas práticas no desenho de APIs REST: usando substantivos ao invés de verbos](https://www.linkedin.com/pulse/boas-pr%C3%A1ticas-desenho-de-apis-rest-usando-ao-inv%C3%A9s-verbos-cardoso/) <br>
 [Conheça 5 editores de design para sua API](https://mundoapi.com.br/tutoriais/editores-de-design-de-apis/) - [[TOP]]<br>
-[]() <br>
-[]() <br>
-[]() <br>
+[Exemplo de fluxograma de API](https://www.lucidchart.com/pages/pt/modelos/exemplo-de-fluxograma-de-api) <br>
+[O guia definitivo para o design de APIs RESTful](https://giulianabezerra.medium.com/o-guia-definitivo-para-o-design-de-apis-restful-c9eef929fe0b) <br>
 
 [As 6 Arquiteturas de API mais procuradas](https://medium.com/havanlabs/as-6-arquiteturas-de-api-mais-procuradas-25128fdbcd72) <br>
 [Padrão de Arquitetura REST](https://docs.melhorenvio.com.br/docs/conceitos-gerais-do-melhor-envio) <br>
