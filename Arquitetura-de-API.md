@@ -1,5 +1,7 @@
 **Arquitetura de API**
 
+[Mundo API](https://mundoapi.com.br/) <br>
+
 Associado a [Web-Python/API](https://github.com/Wanderson304/Python-Web-/wiki/1.1-API-RESTful-FastAPI) <br>
 Associado a [Padrão de API Open API](https://github.com/Wanderson304/Dev-NodeJS/wiki/Padr%C3%A3o-Open-API) <br>
 Associado a [Documentação de API](https://github.com/Wanderson304/Dev-NodeJS/wiki/Documenta%C3%A7%C3%A3o-de-API) <br>
@@ -12,6 +14,13 @@ Associado a [Microserviços](https://github.com/Wanderson304/Dev-NodeJS/wiki/Mic
 [Design-first para desenvolvimento de REST APIs](https://www.youtube.com/watch?v=17p8VoovsMk) - OK <br>
 [API First Design](https://www.youtube.com/watch?v=17p8VoovsMk) <br>
 [Design de APIs](https://www.youtube.com/watch?v=vQnIX_CAUCk) <br>
+
+[Design de APIs: o que é e como fazer na prática?](https://blog.engdb.com.br/design-de-apis/) <br>
+[Boas práticas no desenho de APIs REST: usando substantivos ao invés de verbos](https://www.linkedin.com/pulse/boas-pr%C3%A1ticas-desenho-de-apis-rest-usando-ao-inv%C3%A9s-verbos-cardoso/) <br>
+[Conheça 5 editores de design para sua API](https://mundoapi.com.br/tutoriais/editores-de-design-de-apis/) - [[TOP]]<br>
+[]() <br>
+[]() <br>
+[]() <br>
 
 [As 6 Arquiteturas de API mais procuradas](https://medium.com/havanlabs/as-6-arquiteturas-de-api-mais-procuradas-25128fdbcd72) <br>
 [Padrão de Arquitetura REST](https://docs.melhorenvio.com.br/docs/conceitos-gerais-do-melhor-envio) <br>
