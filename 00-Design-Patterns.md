@@ -10,7 +10,7 @@ Associado a [Engenharia de SoftwareAgeis](https://github.com/Wanderson304/Engenh
 [Os Princípios do SOLID](https://medium.com/@jonesroberto/os-princ%C3%ADpios-do-solid-2c92f75c6276) - OK <br>
 
 [Princípios SOLID em uma API REST com Node.js e TypeScript](https://www.youtube.com/watch?v=vAV4Vy4jfkc)  - OK <br>
-[Construindo APIs Node.js escaláveis com SOLID + TDD - Decode](https://www.youtube.com/watch?v=mjBsii0eiuI) - 19:00 <br>
+[Construindo APIs Node.js escaláveis com SOLID + TDD - Decode](https://www.youtube.com/watch?v=mjBsii0eiuI) - 30:00 <br>
 [Crie e Faça Deploy de uma API COMPLETA com Node, TypeScript & MongoDB](https://www.youtube.com/watch?v=gU3kp7Aw0JI&t=1033s) <br>
 [[S.O.L.I.D em Python](https://www.youtube.com/playlist?list=PLAgbpJQADBGJO32XIkbapOSKfHFjM4H9c)](https://www.youtube.com/watch?v=MdTs8Kpy0ps&list=PLAgbpJQADBGJO32XIkbapOSKfHFjM4H9c) <br>
 
