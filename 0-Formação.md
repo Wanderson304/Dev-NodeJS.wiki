@@ -73,6 +73,7 @@ Siga para [Projetos](https://github.com/Wanderson304/Dev-NodeJS/wiki/Projetos) <
 [Conecta - APIs de Governo para Governo](https://www.gov.br/conecta/catalogo/) - [[Algumas São Livres Outras Privadas]<br>
 [API dados abertos](https://apidadosabertos.saude.gov.br/) - [[Acesso Livre]]<br>
 [Mundo API](https://mundoapi.com.br/apis-publicadas/) - [[Dezenas de API públicas]] <br>
-[MEGA COLEÇÕES DE API](https://github.com/Wanderson304/Python-Web-/wiki/1.1-API-RESTful-FastAPI) - [[TOP]] <br>
+[MEGA COLEÇÃO DE API](https://github.com/Wanderson304/Python-Web-/wiki/1.1-API-RESTful-FastAPI) - [[TOP]] <br>
+[MEGA COLEÇÃO DE API II](https://github.com/public-api-lists/public-api-lists) <br>
 
 Siga para [Architecture](https://github.com/Wanderson304/Dev-NodeJS/wiki/Architecture) <br>
