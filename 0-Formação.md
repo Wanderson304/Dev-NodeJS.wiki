@@ -4,6 +4,7 @@
 Associado a [Segurança de API - GSI-OWASP-Top-10-AP /Formação](https://github.com/Wanderson304/GSI-OWASP-Top-10-API/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 Associado a [Arquitetura-de-API](https://github.com/Wanderson304/Dev-NodeJS/wiki/Arquitetura-de-API) <br>
 Associado a [Data-Engineer/Api](https://github.com/Wanderson304/Data-Engineer/wiki/Api) <br>
+Associado a [Microsoft-Graph](https://github.com/Wanderson304/Microsoft-Graph/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
 OBR: Aprender o suficiente para realizar teste de API.
 
