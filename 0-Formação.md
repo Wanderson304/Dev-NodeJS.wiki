@@ -75,5 +75,6 @@ Siga para [Projetos](https://github.com/Wanderson304/Dev-NodeJS/wiki/Projetos) <
 [API dados abertos](https://apidadosabertos.saude.gov.br/) - [[Acesso Livre]]<br>
 [Mundo API](https://mundoapi.com.br/apis-publicadas/) - [[Dezenas de API públicas]] <br>
 [MEGA COLEÇÕES DE APIs](https://github.com/public-api-lists/public-api-lists)  - [[TOP]] <br>
+[REQBIN](https://reqbin.com/) [[Dezenas de API públicas]]  - [[TOP]] <br>
 
 Siga para [Architecture](https://github.com/Wanderson304/Dev-NodeJS/wiki/Architecture) <br>
